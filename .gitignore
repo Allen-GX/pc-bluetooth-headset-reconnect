@@ -1,0 +1,15 @@
+config.json
+config.json.tmp
+*.log
+*.log.*
+*.lnk
+*.tmp
+*.pdb
+*.zip
+*.exe
+!/FreeClipReconnect.exe
+.vs/
+.env*
+bin/
+obj/
+test-output/
